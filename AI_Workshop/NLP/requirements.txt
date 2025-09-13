@@ -1,0 +1,8 @@
+numpy
+pandas
+psycopg2
+python-dotenv
+tqdm
+openai
+PyMuPDF
+chromadb

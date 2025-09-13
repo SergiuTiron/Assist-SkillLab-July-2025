@@ -1,0 +1,78 @@
+# Global .gitignore for Assist Software Work
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# dotenv environment variables
+.env
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Others
+*.pkl
+*.h5
+
+# Ignore local data
+*.sqlite3
+
+# Ignore test outputs
+*.out
+*.test
+
+# Ignore coverage reports
+htmlcov/
+.coverage
+.tox/
+.nox/
+
+# Ignore system files
+CACHEDIR.TAG
